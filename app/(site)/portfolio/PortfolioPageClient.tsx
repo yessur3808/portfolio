@@ -30,7 +30,13 @@ const PortfolioPageClient = ({ projects }: PortfolioPageClientProps) => {
         <div
           className={`mb-6 flex flex-wrap gap-3 ${isRTL ? "justify-end" : ""}`}
         >
-          <Button href="/#work" variant="secondary">
+          <Button
+            href="/#work"
+            variant="secondary"
+            data-analytics-id="portfolio_back_to_home_showcase"
+            data-analytics-label={messages.portfolioPage.backToHomeShowcase}
+            data-analytics-location="portfolio_archive_header"
+          >
             {messages.portfolioPage.backToHomeShowcase}
           </Button>
         </div>

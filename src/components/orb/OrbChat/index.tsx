@@ -521,6 +521,9 @@ export const OrbChat = () => {
                     type="button"
                     dir="auto"
                     onClick={() => void handleSubmit(suggestion)}
+                    data-analytics-id="orb_suggestion"
+                    data-analytics-label="AI follow-up suggestion"
+                    data-analytics-location="orb_chat_suggestions"
                     disabled={orbState === "thinking"}
                     className="w-full rounded-full border border-white/10 bg-white/[0.03] px-2.5 py-1.5 text-left text-[11px] text-white/80 transition-all hover:border-white/20 hover:bg-white/[0.07] hover:text-white disabled:cursor-not-allowed disabled:opacity-50"
                   >

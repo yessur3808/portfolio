@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import { CookieConsent } from "@/src/components/CookieConsent";
+import { AnalyticsInteractionTracker } from "@/src/components/AnalyticsInteractionTracker";
 import { LocaleProvider } from "@/src/i18n/locale-context";
 import { GA_MEASUREMENT_ID } from "@/src/lib/analytics";
 import {
@@ -111,6 +112,7 @@ const RootLayout = ({
           `}
         </Script>
         <LocaleProvider>
+          <AnalyticsInteractionTracker />
           {children}
           <CookieConsent />
         </LocaleProvider>

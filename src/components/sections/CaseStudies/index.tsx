@@ -162,6 +162,8 @@ const CaseStudies = () => {
                   <ProjectReleaseStatus
                     items={project.releaseStatus}
                     label={messages.projectDetailPage.releaseStatus}
+                    projectSlug={project.slug}
+                    location="case_studies_card_release_status"
                   />
 
                   <p className="line-clamp-3 text-sm leading-6 text-[color:var(--text-muted)]">
@@ -232,6 +234,8 @@ const CaseStudies = () => {
                       <ProjectGitHubLink
                         href={project.links.repo}
                         label={`${messages.caseStudiesSection.openSourceCodeFor} ${project.title}`}
+                        projectSlug={project.slug}
+                        location="case_studies_card_footer"
                         onClick={() => {
                           trackEvent("portfolio_click", {
                             project_slug: project.slug,

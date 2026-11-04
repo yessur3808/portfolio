@@ -53,7 +53,13 @@ export const OrbAssistant = ({ className }: OrbAssistantProps) => {
         <ul aria-label={i18n.orbAssistant.suggestionsAria}>
           {lastResponse.suggestions.map((s) => (
             <li key={s}>
-              <button type="button" onClick={() => void handleSubmit(s)}>
+              <button
+                type="button"
+                onClick={() => void handleSubmit(s)}
+                data-analytics-id="orb_suggestion"
+                data-analytics-label="AI follow-up suggestion"
+                data-analytics-location="orb_assistant_suggestions"
+              >
                 {s}
               </button>
             </li>

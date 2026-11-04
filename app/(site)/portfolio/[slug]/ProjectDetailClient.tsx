@@ -33,16 +33,30 @@ const ProjectDetailClient = ({ project }: ProjectDetailClientProps) => {
         <div
           className={`mb-6 flex flex-wrap gap-3 ${isRTL ? "justify-end" : ""}`}
         >
-          <Button href="/portfolio" variant="secondary">
+          <Button
+            href="/portfolio"
+            variant="secondary"
+            data-analytics-id="project_detail_back_to_portfolio"
+            data-analytics-label={messages.projectDetailPage.backToPortfolio}
+            data-analytics-location="project_detail_header"
+          >
             {messages.projectDetailPage.backToPortfolio}
           </Button>
-          <Button href="/#work" variant="ghost">
+          <Button
+            href="/#work"
+            variant="ghost"
+            data-analytics-id="project_detail_back_to_home"
+            data-analytics-label={messages.projectDetailPage.backToHome}
+            data-analytics-location="project_detail_header"
+          >
             {messages.projectDetailPage.backToHome}
           </Button>
           {project.links.repo ? (
             <ProjectGitHubLink
               href={project.links.repo}
               label={`${messages.caseStudiesSection.openSourceCodeFor} ${project.title}`}
+              projectSlug={project.slug}
+              location="project_detail_header"
             />
           ) : null}
         </div>
@@ -103,6 +117,8 @@ const ProjectDetailClient = ({ project }: ProjectDetailClientProps) => {
                   <ProjectReleaseStatus
                     items={project.releaseStatus}
                     label={messages.projectDetailPage.releaseStatus}
+                    projectSlug={project.slug}
+                    location="project_detail_release_status"
                   />
                 </section>
               ) : null}

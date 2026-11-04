@@ -35,6 +35,28 @@ export type AnalyticsEvent =
   | { type: "portfolio_click"; project_slug: string; project_category?: string }
   | { type: "portfolio_view"; project_slug: string }
   | {
+      type: "ui_interaction";
+      interaction_type: "button" | "link";
+      button_id: string;
+      button_label: string;
+      button_location: string;
+      page_path: string;
+    }
+  | {
+      type: "ui_selection";
+      button_id: string;
+      button_label: string;
+      button_location: string;
+      selection_value?: string;
+      page_path: string;
+    }
+  | {
+      type: "app_store_click";
+      project_slug?: string;
+      platform: string;
+      button_location: string;
+    }
+  | {
       type: "contact_click";
       contact_type: "email" | "linkedin" | "github" | "twitter";
     }

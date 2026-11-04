@@ -68,6 +68,10 @@ export const PortfolioGrid = ({ projects }: PortfolioGridProps) => {
             <select
               value={sortBy}
               onChange={(event) => setSortBy(event.target.value)}
+              data-analytics-id="portfolio_sort_order"
+              data-analytics-label={messages.portfolioPage.sortOrder}
+              data-analytics-location="portfolio_archive_controls"
+              data-analytics-event="portfolio_sort_changed"
               className="w-full rounded-xl border border-slate-700/70 bg-slate-950/70 px-3 py-2 text-sm text-slate-200 outline-none transition-colors focus:border-blue-400"
             >
               <option value="latest">
@@ -100,6 +104,11 @@ export const PortfolioGrid = ({ projects }: PortfolioGridProps) => {
               {preferredLink ? (
                 <Link
                   href={preferredLink}
+                  data-analytics-id="portfolio_card_surface"
+                  data-analytics-label={project.title}
+                  data-analytics-location="portfolio_archive_card_surface"
+                  data-analytics-project-slug={project.slug}
+                  data-analytics-link-type="external"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`${project.links.demo ? messages.caseStudiesSection.openLiveProjectFor : project.links.repo ? messages.caseStudiesSection.openSourceCodeFor : messages.caseStudiesSection.openArticleFor} ${project.title}`}
@@ -190,6 +199,8 @@ export const PortfolioGrid = ({ projects }: PortfolioGridProps) => {
                   <ProjectReleaseStatus
                     items={project.releaseStatus}
                     label={messages.projectDetailPage.releaseStatus}
+                    projectSlug={project.slug}
+                    location="portfolio_archive_card_release_status"
                   />
 
                   <p className="line-clamp-3 text-sm leading-6 text-[color:var(--text-muted)]">
@@ -215,6 +226,11 @@ export const PortfolioGrid = ({ projects }: PortfolioGridProps) => {
                   <div className="pointer-events-auto mt-auto flex gap-2 pt-2">
                     <Link
                       href={`/portfolio/${project.slug}`}
+                      data-analytics-id="portfolio_view_details"
+                      data-analytics-label={`${messages.caseStudiesSection.viewDetails} ${project.title}`}
+                      data-analytics-location="portfolio_archive_card_footer"
+                      data-analytics-project-slug={project.slug}
+                      data-analytics-link-type="details"
                       aria-label={`${messages.caseStudiesSection.viewDetails} ${project.title}`}
                       className="mission-chip mission-scanline flex-1 justify-center rounded-md border-[color:var(--border-cyan)] bg-[rgba(34,211,238,0.1)] px-2.5 py-2 text-center text-xs font-semibold text-[color:var(--accent-cyan)] transition-all duration-200 motion-reduce:transition-none hover:bg-[rgba(34,211,238,0.16)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--accent-cyan)] focus-visible:ring-offset-2 focus-visible:ring-offset-[color:var(--bg-deep)]"
                     >
@@ -223,6 +239,11 @@ export const PortfolioGrid = ({ projects }: PortfolioGridProps) => {
                     {primaryActionLink ? (
                       <Link
                         href={primaryActionLink}
+                        data-analytics-id="portfolio_external_action"
+                        data-analytics-label={`${project.links.demo ? messages.caseStudiesSection.openLiveProjectFor : messages.caseStudiesSection.openArticleFor} ${project.title}`}
+                        data-analytics-location="portfolio_archive_card_footer"
+                        data-analytics-project-slug={project.slug}
+                        data-analytics-link-type={project.links.demo ? "demo" : "article"}
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label={`${project.links.demo ? messages.caseStudiesSection.openLiveProjectFor : messages.caseStudiesSection.openArticleFor} ${project.title}`}
@@ -237,6 +258,8 @@ export const PortfolioGrid = ({ projects }: PortfolioGridProps) => {
                       <ProjectGitHubLink
                         href={project.links.repo}
                         label={`${messages.caseStudiesSection.openSourceCodeFor} ${project.title}`}
+                        projectSlug={project.slug}
+                        location="portfolio_archive_card_footer"
                       />
                     ) : null}
                   </div>
