@@ -13,6 +13,7 @@ import { Button } from "@/src/components/ui/Button";
 import { PortfolioCard } from "@/src/components/ui/PortfolioCard";
 import { ProjectReleaseStatus } from "@/src/components/ui/ProjectReleaseStatus";
 import { ProjectGitHubLink } from "@/src/components/ui/ProjectGitHubLink";
+import { ProjectStoreLinks } from "@/src/components/ui/ProjectStoreLinks";
 import { Section } from "@/src/components/ui/Section";
 import { trackEvent } from "@/src/lib/analytics";
 
@@ -203,6 +204,12 @@ const CaseStudies = () => {
                     >
                       {messages.caseStudiesSection.viewDetails}
                     </Link>
+                    <ProjectStoreLinks
+                      items={project.releaseStatus}
+                      projectTitle={project.title}
+                      projectSlug={project.slug}
+                      location="case_studies_card_footer"
+                    />
                     {primaryActionLink ? (
                       <Link
                         href={primaryActionLink}

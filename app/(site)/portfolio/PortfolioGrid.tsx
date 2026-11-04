@@ -7,6 +7,7 @@ import { useMemo, useState } from "react";
 import { PortfolioCard } from "@/src/components/ui/PortfolioCard";
 import { ProjectReleaseStatus } from "@/src/components/ui/ProjectReleaseStatus";
 import { ProjectGitHubLink } from "@/src/components/ui/ProjectGitHubLink";
+import { ProjectStoreLinks } from "@/src/components/ui/ProjectStoreLinks";
 import { useI18n } from "@/src/i18n/locale-context";
 import {
   getPreferredProjectLink,
@@ -236,6 +237,12 @@ export const PortfolioGrid = ({ projects }: PortfolioGridProps) => {
                     >
                       {messages.caseStudiesSection.viewDetails}
                     </Link>
+                    <ProjectStoreLinks
+                      items={project.releaseStatus}
+                      projectTitle={project.title}
+                      projectSlug={project.slug}
+                      location="portfolio_archive_card_footer"
+                    />
                     {primaryActionLink ? (
                       <Link
                         href={primaryActionLink}
