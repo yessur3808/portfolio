@@ -57,8 +57,9 @@
         "status": "Coming soon"
       },
       {
-        "platform": "iOS",
-        "status": "Awaiting approval"
+        "platform": "iOS App Store",
+        "status": "Available now",
+        "href": "https://apps.apple.com/app/id6817458942"
       }
     ],
     "links": {}

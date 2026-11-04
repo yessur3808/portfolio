@@ -9,6 +9,7 @@ export type ProjectLinkSet = {
 export type ProjectReleaseStatus = {
   platform: string;
   status: string;
+  href?: string;
 };
 
 export type ProjectRecord = {
@@ -53,9 +54,15 @@ const normalizeProject = (input: RawProjectRecord): ProjectRecord => ({
   period: input.period,
   featured: Boolean(input.featured),
   releaseStatus: Array.isArray(input.releaseStatus)
-    ? input.releaseStatus.filter(
-        (item) => Boolean(item?.platform?.trim() && item?.status?.trim()),
-      )
+    ? input.releaseStatus
+        .filter((item) =>
+          Boolean(item?.platform?.trim() && item?.status?.trim()),
+        )
+        .map((item) => ({
+          platform: item.platform.trim(),
+          status: item.status.trim(),
+          href: item.href?.trim() || undefined,
+        }))
     : undefined,
   links: input.links ?? {},
 });
