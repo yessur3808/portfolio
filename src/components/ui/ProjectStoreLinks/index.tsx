@@ -10,8 +10,8 @@ type ProjectStoreLinksProps = {
 };
 
 const AppleIcon = (props: SVGProps<SVGSVGElement>) => (
-  <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
-    <path d="M16.365 1.43c0 1.14-.417 2.185-1.103 2.983-.743.855-1.963 1.51-3.032 1.425-.135-1.099.393-2.268 1.055-2.987.735-.806 2.001-1.382 3.08-1.421Zm3.746 15.012c-.58 1.296-.857 1.875-1.603 3.019-1.041 1.596-2.51 3.587-4.329 3.6-1.617.015-2.036-1.059-4.234-1.047-2.198.012-2.66 1.064-4.276 1.05-1.82-.016-3.212-1.813-4.254-3.41C-1.5 15.19-1.808 9.964.002 6.71c1.287-2.312 3.318-3.665 5.228-3.665 1.943 0 3.165 1.057 4.77 1.057 1.557 0 2.504-1.06 4.754-1.06 1.7 0 3.503.926 4.79 2.527-4.207 2.306-3.523 8.316.567 10.873Z" />
+  <svg viewBox="0 0 384 512" fill="currentColor" {...props}>
+    <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.6-26.6-46.8-41.3-84.7-44.2-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.6 4 184.8 4 272.8 4 298.8 8.8 325.6 18.4 353c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-88-61.7-90.2Zm-57.5-163.5c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-33.3Z" />
   </svg>
 );
 
@@ -72,7 +72,7 @@ export const ProjectStoreLinks = ({
             data-analytics-link-type="store"
             className={activeClassName}
           >
-            <AppleIcon className="h-4 w-4" aria-hidden="true" />
+            <AppleIcon className="h-[18px] w-[18px]" aria-hidden="true" />
           </a>
         ) : (
           <button
@@ -82,7 +82,7 @@ export const ProjectStoreLinks = ({
             title={appleLabel}
             className={disabledClassName}
           >
-            <AppleIcon className="h-4 w-4" aria-hidden="true" />
+            <AppleIcon className="h-[18px] w-[18px]" aria-hidden="true" />
           </button>
         )
       ) : null}
