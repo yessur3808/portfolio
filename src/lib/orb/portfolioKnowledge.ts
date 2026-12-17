@@ -147,6 +147,7 @@ const MULTILINGUAL_TAG_SYNONYMS: Record<string, string[]> = {
   "digital wallet": ["portefeuille numérique", "محفظة رقمية"],
   "trade finance": ["finance commerciale", "تمويل التجارة"],
   tradefi: ["finance commerciale", "تريد فاي", "تمويل تجاري"],
+  prenetics: ["برينيتكس"],
   "hex trust": ["هيكس تراست"],
   "crypto.com": ["كريبتو دوت كوم"],
   scmp: ["south china morning post", "ساوث تشاينا مورنينغ بوست"],
@@ -305,6 +306,32 @@ const contactChunks = (): KnowledgeChunk[] => {
 
 const deepExperienceChunks = (): KnowledgeChunk[] => {
   return [
+    {
+      id: "experience:prenetics-overview-deep",
+      title: "Prenetics - Technical Lead, architecture, and AI engineering workflows",
+      content:
+        "At Prenetics (Hong Kong, Sep 2026 - Present), Yaser serves as Technical Lead, leading architecture and delivery for Prenetics' DTC and subscription platforms across Shopify Plus, Skio, Klaviyo, Microsoft Dynamics 365, and global 3PL partners using TypeScript, Go, Python, PostgreSQL, AWS, GCP, CLI automation, and Bash. He redesigns order, subscription, and inventory systems using service-oriented architectures to improve scalability, observability, security, and failure recovery; sets engineering standards through hands-on system design, code reviews, automated testing, and CI/CD pipelines built with GitHub Actions, GCP, and AWS; leads and mentors a team of engineers while partnering with product, design, growth, and operations teams; and develops AI-powered multi-agent workflows for engineering research, development, quality assurance, and incident response with clear human oversight and accountability.",
+      sectionId: "experience",
+      type: "experience",
+      tags: makeTags(
+        "prenetics",
+        "technical lead",
+        "dtc",
+        "subscription platforms",
+        "shopify plus",
+        "skio",
+        "klaviyo",
+        "microsoft dynamics 365",
+        "3pl",
+        "service-oriented architecture",
+        "github actions",
+        "gcp",
+        "aws",
+        "ai multi-agent workflows",
+        "technical leadership",
+        "team leadership",
+      ),
+    },
     {
       id: "experience:hex-trust-overview-deep",
       title: "Hex Trust - overall scope and leadership",
@@ -853,6 +880,27 @@ const deepExperienceChunks = (): KnowledgeChunk[] => {
 const narrativeExperienceChunks = (): KnowledgeChunk[] => {
   return [
     {
+      id: "narrative:prenetics-full",
+      title: "Prenetics - full narrative",
+      content:
+        "At Prenetics in Hong Kong (Sep 2026 - Present), I serve as Technical Lead, leading architecture and delivery for Prenetics' DTC and subscription platforms across Shopify Plus, Skio, Klaviyo, Microsoft Dynamics 365, and global 3PL partners using TypeScript, Go, Python, PostgreSQL, AWS, GCP, CLI automation, and Bash. I redesign order, subscription, and inventory systems using service-oriented architectures to improve scalability, observability, security, and failure recovery. I set engineering standards through hands-on system design, code reviews, automated testing, and CI/CD pipelines built with GitHub Actions, GCP, and AWS. I lead and mentor a team of engineers, partnering with product, design, growth, and operations teams to translate business priorities into actionable technical roadmaps. I also develop AI-powered multi-agent workflows for engineering research, development, quality assurance, and incident response, with clear human oversight and accountability.",
+      sectionId: "experience",
+      type: "experience",
+      tags: makeTags(
+        "prenetics full narrative",
+        "prenetics",
+        "technical lead",
+        "shopify plus",
+        "skio",
+        "klaviyo",
+        "dynamics 365",
+        "gcp",
+        "aws",
+        "github actions",
+        "ai multi-agent workflows",
+      ),
+    },
+    {
       id: "narrative:hex-trust-full",
       title: "Hex Trust - full narrative",
       content:
@@ -1242,10 +1290,12 @@ export const getPortfolioKnowledge = (): KnowledgeChunk[] => {
       id: "profile:senior-summary",
       title: "Senior full stack profile summary",
       content:
-        "Senior Full Stack Software Engineer with 8+ years of experience building and maintaining production web applications, internal platforms, and financial technology systems across regulated fintech, digital asset, trade finance, and media environments. Strong hands-on expertise in React, Next.js, TypeScript, Node.js, REST APIs, MongoDB, and cloud-based production systems. Experienced in end-to-end feature ownership including API integration, authentication flows, data layer design, production support, and collaboration with product, operations, compliance, and business stakeholders. Based in Hong Kong and immediately available.",
+        "Technical Lead at Prenetics and Senior Full Stack Software Engineer with 8+ years of experience building and maintaining production web applications, internal platforms, and financial technology systems across DTC/subscription platforms, regulated fintech, digital asset, trade finance, and media environments. Strong hands-on expertise in React, Next.js, TypeScript, Node.js, Go, Python, REST APIs, PostgreSQL, MongoDB, AWS, GCP, and cloud-based production systems. Experienced in owning features end to end, integrating APIs, designing authentication flows, improving data layers, supporting production platforms, and working closely with product, operations, compliance, and business stakeholders. Based in Hong Kong.",
       sectionId: "about",
       type: "profile",
       tags: makeTags(
+        "technical lead",
+        "prenetics",
         "senior full stack engineer",
         "8+ years",
         "fintech",
@@ -1253,7 +1303,6 @@ export const getPortfolioKnowledge = (): KnowledgeChunk[] => {
         "trade finance",
         "media",
         "hong kong",
-        "immediately available",
       ),
     },
     {

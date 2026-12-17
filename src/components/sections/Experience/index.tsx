@@ -78,7 +78,7 @@ const TimelineCard = memo(function TimelineCard({
             </div>
           </header>
 
-          <div className="flex flex-1 flex-col gap-2.5 pr-1 sm:gap-3">
+          <div className="flex min-h-0 flex-1 flex-col gap-2.5 overflow-y-auto pr-1 sm:gap-3">
             <section
               aria-label={`${item.company} highlights`}
               id={`${itemId}-details`}

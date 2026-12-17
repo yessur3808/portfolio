@@ -65,7 +65,7 @@ const chunksToUse = (query: string, results: SemanticSearchResult[]): SemanticSe
       query,
     );
   const deepQuery =
-    /\b(deep|in depth|detailed|details|explain|breakdown|walk me through|tell me about|hex trust|crypto\.com|ai link|tradefi|scmp|polyasia|creative coding hk)\b/i.test(
+    /\b(deep|in depth|detailed|details|explain|breakdown|walk me through|tell me about|prenetics|hex trust|crypto\.com|ai link|tradefi|scmp|polyasia|creative coding hk)\b/i.test(
       query,
     );
   const verbatimQuery =

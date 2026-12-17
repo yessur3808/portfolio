@@ -38,6 +38,7 @@ export const skillGroups: SkillGroup[] = [
     skills: [
       "React",
       "Next.js",
+      "Vite",
       "Electron",
       "D3.js",
       "HTML",
@@ -81,6 +82,7 @@ export const skillGroups: SkillGroup[] = [
     title: "Cloud / DevOps / Tools",
     skills: [
       "AWS",
+      "GCP",
       "Azure",
       "AliCloud",
       "Docker",

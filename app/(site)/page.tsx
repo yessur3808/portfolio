@@ -56,10 +56,10 @@ const homeSchema = {
       "@id": `${SITE_URL}/#person`,
       name: "Yaser Ibrahim",
       url: SITE_URL,
-      jobTitle: "Senior Full Stack Software Engineer",
+      jobTitle: "Technical Lead / Senior Full Stack Software Engineer",
       worksFor: {
         "@type": "Organization",
-        name: "Independent",
+        name: "Prenetics",
       },
       sameAs: [
         "https://linkedin.com/in/yaseribrahim510",
